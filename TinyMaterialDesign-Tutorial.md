@@ -213,7 +213,7 @@ app.screen().addWidget(demoButton);
 
 ![Button](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/button.png)
 
-*Full sketch: [`examples/controls/button/button.ino`](../examples/controls/button/button.ino)*
+*Full sketch: [`examples/controls/button/button.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/button/button.ino)*
 
 ### `IconButton`
 
@@ -238,7 +238,7 @@ app.screen().addWidget(demoIconButton);
 
 ![IconButton](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/icon-button.png)
 
-*Full sketch: [`examples/controls/icon-button/icon-button.ino`](../examples/controls/icon-button/icon-button.ino)*
+*Full sketch: [`examples/controls/icon-button/icon-button.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/icon-button/icon-button.ino)*
 
 ### `FloatingActionButton` (alias `FAB`)
 
@@ -261,7 +261,7 @@ app.screen().addWidget(demoFab);
 
 ![FloatingActionButton (FAB)](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/fab.png)
 
-*Full sketch: [`examples/controls/fab/fab.ino`](../examples/controls/fab/fab.ino)*
+*Full sketch: [`examples/controls/fab/fab.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/fab/fab.ino)*
 
 ### `Chip`
 
@@ -284,7 +284,7 @@ app.screen().addWidget(demoChip);
 
 ![Chip](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/chip.png)
 
-*Full sketch: [`examples/controls/chip/chip.ino`](../examples/controls/chip/chip.ino)*
+*Full sketch: [`examples/controls/chip/chip.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/chip/chip.ino)*
 
 ---
 
@@ -310,7 +310,7 @@ app.screen().addWidget(demoCheckbox);
 
 ![Checkbox](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/checkbox.png)
 
-*Full sketch: [`examples/controls/checkbox/checkbox.ino`](../examples/controls/checkbox/checkbox.ino)*
+*Full sketch: [`examples/controls/checkbox/checkbox.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/checkbox/checkbox.ino)*
 
 ### `Switch`
 
@@ -332,7 +332,7 @@ app.screen().addWidget(demoSwitch);
 
 ![Switch](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/switch.png)
 
-*Full sketch: [`examples/controls/switch/switch.ino`](../examples/controls/switch/switch.ino)*
+*Full sketch: [`examples/controls/switch/switch.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/switch/switch.ino)*
 
 ### `RadioButton` + `RadioGroup`
 
@@ -356,7 +356,7 @@ app.screen().addWidget(demoRadio);
 
 ![RadioButton](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/radio-button.png)
 
-*Full sketch: [`examples/controls/radio-button/radio-button.ino`](../examples/controls/radio-button/radio-button.ino)*
+*Full sketch: [`examples/controls/radio-button/radio-button.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/radio-button/radio-button.ino)*
 
 ### `Slider`
 
@@ -378,7 +378,7 @@ app.screen().addWidget(demoSlider);
 
 ![Slider](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/slider.png)
 
-*Full sketch: [`examples/controls/slider/slider.ino`](../examples/controls/slider/slider.ino)*
+*Full sketch: [`examples/controls/slider/slider.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/slider/slider.ino)*
 
 ### `SegmentedButton`
 
@@ -403,7 +403,7 @@ app.screen().addWidget(demoSegmented);
 
 ![SegmentedButton](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/segmented-button.png)
 
-*Full sketch: [`examples/controls/segmented-button/segmented-button.ino`](../examples/controls/segmented-button/segmented-button.ino)*
+*Full sketch: [`examples/controls/segmented-button/segmented-button.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/segmented-button/segmented-button.ino)*
 
 ### `Badge`
 
@@ -426,7 +426,7 @@ app.screen().addWidget(demoBadge);
 
 ![Badge](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/badge.png)
 
-*Full sketch: [`examples/controls/badge/badge.ino`](../examples/controls/badge/badge.ino)*
+*Full sketch: [`examples/controls/badge/badge.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/badge/badge.ino)*
 
 ---
 
@@ -452,7 +452,7 @@ app.screen().addWidget(demoProgress);
 
 ![LinearProgressIndicator](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/linear-progress-indicator.png)
 
-*Full sketch: [`examples/controls/linear-progress-indicator/linear-progress-indicator.ino`](../examples/controls/linear-progress-indicator/linear-progress-indicator.ino)*
+*Full sketch: [`examples/controls/linear-progress-indicator/linear-progress-indicator.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/linear-progress-indicator/linear-progress-indicator.ino)*
 
 ### `CircularProgressIndicator`
 
@@ -474,7 +474,7 @@ app.screen().addWidget(demoProgress);
 
 ![CircularProgressIndicator](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/circular-progress-indicator.png)
 
-*Full sketch: [`examples/controls/circular-progress-indicator/circular-progress-indicator.ino`](../examples/controls/circular-progress-indicator/circular-progress-indicator.ino)*
+*Full sketch: [`examples/controls/circular-progress-indicator/circular-progress-indicator.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/circular-progress-indicator/circular-progress-indicator.ino)*
 
 ### `Snackbar`
 
@@ -497,7 +497,7 @@ demoSnackbar.show("Saved", "Undo");
 
 ![Snackbar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/snackbar.png)
 
-*Full sketch: [`examples/controls/snackbar/snackbar.ino`](../examples/controls/snackbar/snackbar.ino)*
+*Full sketch: [`examples/controls/snackbar/snackbar.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/snackbar/snackbar.ino)*
 
 ### `Tooltip`
 
@@ -522,7 +522,7 @@ demoTooltip.showFor(Bounds(app.width() / 2 - 10, app.height() / 2 - 10, 20, 20),
 
 ![Tooltip](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/tooltip.png)
 
-*Full sketch: [`examples/controls/tooltip/tooltip.ino`](../examples/controls/tooltip/tooltip.ino)*
+*Full sketch: [`examples/controls/tooltip/tooltip.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/tooltip/tooltip.ino)*
 
 ### `Banner`
 
@@ -546,7 +546,7 @@ app.screen().addFixedWidget(demoBanner);
 
 ![Banner](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/banner.png)
 
-*Full sketch: [`examples/controls/banner/banner.ino`](../examples/controls/banner/banner.ino)*
+*Full sketch: [`examples/controls/banner/banner.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/banner/banner.ino)*
 
 ---
 
@@ -572,7 +572,7 @@ app.screen().addWidget(demoCard);
 
 ![Card](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/card.png)
 
-*Full sketch: [`examples/controls/card/card.ino`](../examples/controls/card/card.ino)*
+*Full sketch: [`examples/controls/card/card.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/card/card.ino)*
 
 ### `MediaCard`
 
@@ -594,7 +594,7 @@ app.screen().addWidget(demoMediaCard);
 
 ![MediaCard](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/media-card.png)
 
-*Full sketch: [`examples/controls/media-card/media-card.ino`](../examples/controls/media-card/media-card.ino)*
+*Full sketch: [`examples/controls/media-card/media-card.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/media-card/media-card.ino)*
 
 ### `Carousel`
 
@@ -627,7 +627,7 @@ app.screen().addWidget(demoCarousel);
 
 ![Carousel](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/carousel.png)
 
-*Full sketch: [`examples/controls/carousel/carousel.ino`](../examples/controls/carousel/carousel.ino)*
+*Full sketch: [`examples/controls/carousel/carousel.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/carousel/carousel.ino)*
 
 ### `Container`
 
@@ -659,7 +659,7 @@ app.screen().addWidget(demoContainer);
 
 ![Container](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/container.png)
 
-*Full sketch: [`examples/controls/container/container.ino`](../examples/controls/container/container.ino)*
+*Full sketch: [`examples/controls/container/container.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/container/container.ino)*
 
 ### Container - Virtualized content
 
@@ -707,7 +707,7 @@ app.screen().addWidget(bigList);
 
 ![Virtualized list](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/virtualized-list.png)
 
-*Full sketch: [`examples/controls/virtualized-list/virtualized-list.ino`](../examples/controls/virtualized-list/virtualized-list.ino)*
+*Full sketch: [`examples/controls/virtualized-list/virtualized-list.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/virtualized-list/virtualized-list.ino)*
 
 **Guidelines**
 
@@ -736,7 +736,7 @@ app.screen().addWidget(demoListItem);
 
 ![ListItem](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/list-item.png)
 
-*Full sketch: [`examples/controls/list-item/list-item.ino`](../examples/controls/list-item/list-item.ino)*
+*Full sketch: [`examples/controls/list-item/list-item.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/list-item/list-item.ino)*
 
 ### `Divider`
 
@@ -756,7 +756,7 @@ app.screen().addWidget(demoDivider);
 
 ![Divider](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/divider.png)
 
-*Full sketch: [`examples/controls/divider/divider.ino`](../examples/controls/divider/divider.ino)*
+*Full sketch: [`examples/controls/divider/divider.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/divider/divider.ino)*
 
 ### `Label`
 
@@ -778,7 +778,7 @@ app.screen().addWidget(demoLabel);
 
 ![Label](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/label.png)
 
-*Full sketch: [`examples/controls/label/label.ino`](../examples/controls/label/label.ino)*
+*Full sketch: [`examples/controls/label/label.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/label/label.ino)*
 
 ---
 
@@ -820,7 +820,7 @@ app.screen().addFixedWidget(demoAppBar);
 
 ![AppBar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/app-bar.png)
 
-*Full sketch: [`examples/controls/app-bar/app-bar.ino`](../examples/controls/app-bar/app-bar.ino)*
+*Full sketch: [`examples/controls/app-bar/app-bar.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/app-bar/app-bar.ino)*
 
 ### `TabBar`
 
@@ -845,7 +845,7 @@ app.screen().addWidget(demoTabs);
 
 ![TabBar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/tab-bar.png)
 
-*Full sketch: [`examples/controls/tab-bar/tab-bar.ino`](../examples/controls/tab-bar/tab-bar.ino)*
+*Full sketch: [`examples/controls/tab-bar/tab-bar.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/tab-bar/tab-bar.ino)*
 
 ### `NavigationBar`
 
@@ -870,7 +870,7 @@ app.screen().addFixedWidget(demoNavBar);
 
 ![NavigationBar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/navigation-bar.png)
 
-*Full sketch: [`examples/controls/navigation-bar/navigation-bar.ino`](../examples/controls/navigation-bar/navigation-bar.ino)*
+*Full sketch: [`examples/controls/navigation-bar/navigation-bar.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/navigation-bar/navigation-bar.ino)*
 
 ### `NavigationRail`
 
@@ -894,7 +894,7 @@ app.screen().addFixedWidget(demoNavRail);
 
 ![NavigationRail](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/navigation-rail.png)
 
-*Full sketch: [`examples/controls/navigation-rail/navigation-rail.ino`](../examples/controls/navigation-rail/navigation-rail.ino)*
+*Full sketch: [`examples/controls/navigation-rail/navigation-rail.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/navigation-rail/navigation-rail.ino)*
 
 ### `Drawer`
 
@@ -927,7 +927,7 @@ app.screen().presentDialog(demoDrawer);
 
 ![Drawer](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/drawer.png)
 
-*Full sketch: [`examples/controls/drawer/drawer.ino`](../examples/controls/drawer/drawer.ino)*
+*Full sketch: [`examples/controls/drawer/drawer.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/drawer/drawer.ino)*
 
 ### `Menu`
 
@@ -959,7 +959,7 @@ app.screen().presentDialog(demoMenu);
 
 ![Menu](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/menu.png)
 
-*Full sketch: [`examples/controls/menu/menu.ino`](../examples/controls/menu/menu.ino)*
+*Full sketch: [`examples/controls/menu/menu.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/menu/menu.ino)*
 
 ### `Dialog`
 
@@ -991,7 +991,7 @@ app.screen().presentDialog(demoDialog);
 
 ![Dialog](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/dialog.png)
 
-*Full sketch: [`examples/controls/dialog/dialog.ino`](../examples/controls/dialog/dialog.ino)*
+*Full sketch: [`examples/controls/dialog/dialog.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/dialog/dialog.ino)*
 
 ### `BottomSheet`
 
@@ -1023,7 +1023,7 @@ app.screen().presentDialog(demoSheet);
 
 ![BottomSheet](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/bottom-sheet.png)
 
-*Full sketch: [`examples/controls/bottom-sheet/bottom-sheet.ino`](../examples/controls/bottom-sheet/bottom-sheet.ino)*
+*Full sketch: [`examples/controls/bottom-sheet/bottom-sheet.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/bottom-sheet/bottom-sheet.ino)*
 
 ---
 
@@ -1051,7 +1051,7 @@ app.screen().addWidget(demoField);
 
 ![TextField](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/text-field.png)
 
-*Full sketch: [`examples/controls/text-field/text-field.ino`](../examples/controls/text-field/text-field.ino)*
+*Full sketch: [`examples/controls/text-field/text-field.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/text-field/text-field.ino)*
 
 ### `TextArea`
 
@@ -1075,7 +1075,7 @@ app.screen().addWidget(demoArea);
 
 ![TextArea](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/text-area.png)
 
-*Full sketch: [`examples/controls/text-area/text-area.ino`](../examples/controls/text-area/text-area.ino)*
+*Full sketch: [`examples/controls/text-area/text-area.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/text-area/text-area.ino)*
 
 ### `SearchBar`
 
@@ -1099,7 +1099,7 @@ app.screen().addWidget(demoSearch);
 
 ![SearchBar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/search-bar.png)
 
-*Full sketch: [`examples/controls/search-bar/search-bar.ino`](../examples/controls/search-bar/search-bar.ino)*
+*Full sketch: [`examples/controls/search-bar/search-bar.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/search-bar/search-bar.ino)*
 
 ### `Keyboard`
 
@@ -1126,7 +1126,7 @@ app.screen().addFixedWidget(demoKeyboard);
 
 ![Keyboard](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/keyboard.png)
 
-*Full sketch: [`examples/controls/keyboard/keyboard.ino`](../examples/controls/keyboard/keyboard.ino)*
+*Full sketch: [`examples/controls/keyboard/keyboard.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/keyboard/keyboard.ino)*
 
 ---
 
@@ -1181,11 +1181,11 @@ for (size_t i = 0; i < 4; ++i) {
 }
 ```
 
-*Header: [`Core/GridLayout.h`](../src/TinyMaterialDesign/Core/GridLayout.h)*
+*Header: [`Core/GridLayout.h`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/src/TinyMaterialDesign/Core/GridLayout.h)*
 
 ![GridLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/grid-layout.png)
 
-*Full sketch: [`examples/layouts/grid-layout/grid-layout.ino`](../examples/layouts/grid-layout/grid-layout.ino)*
+*Full sketch: [`examples/layouts/grid-layout/grid-layout.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/layouts/grid-layout/grid-layout.ino)*
 
 ### `LinearLayout`
 
@@ -1213,11 +1213,11 @@ app.screen().addWidget(buttonB);
 app.screen().addWidget(buttonC);
 ```
 
-*Header: [`Core/LinearLayout.h`](../src/TinyMaterialDesign/Core/LinearLayout.h)*
+*Header: [`Core/LinearLayout.h`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/src/TinyMaterialDesign/Core/LinearLayout.h)*
 
 ![LinearLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/linear-layout.png)
 
-*Full sketch: [`examples/layouts/linear-layout/linear-layout.ino`](../examples/layouts/linear-layout/linear-layout.ino)*
+*Full sketch: [`examples/layouts/linear-layout/linear-layout.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/layouts/linear-layout/linear-layout.ino)*
 
 ### `FlowLayout`
 
@@ -1247,11 +1247,11 @@ for (size_t i = 0; i < 6; ++i) {
 }
 ```
 
-*Header: [`Core/FlowLayout.h`](../src/TinyMaterialDesign/Core/FlowLayout.h)*
+*Header: [`Core/FlowLayout.h`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/src/TinyMaterialDesign/Core/FlowLayout.h)*
 
 ![FlowLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/flow-layout.png)
 
-*Full sketch: [`examples/layouts/flow-layout/flow-layout.ino`](../examples/layouts/flow-layout/flow-layout.ino)*
+*Full sketch: [`examples/layouts/flow-layout/flow-layout.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/layouts/flow-layout/flow-layout.ino)*
 
 ### `SplitLayout`
 
@@ -1276,11 +1276,11 @@ app.screen().addWidget(navCard);
 app.screen().addWidget(contentCard);
 ```
 
-*Header: [`Core/SplitLayout.h`](../src/TinyMaterialDesign/Core/SplitLayout.h)*
+*Header: [`Core/SplitLayout.h`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/src/TinyMaterialDesign/Core/SplitLayout.h)*
 
 ![SplitLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/split-layout.png)
 
-*Full sketch: [`examples/layouts/split-layout/split-layout.ino`](../examples/layouts/split-layout/split-layout.ino)*
+*Full sketch: [`examples/layouts/split-layout/split-layout.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/layouts/split-layout/split-layout.ino)*
 
 ### `AnchorLayout`
 
@@ -1310,11 +1310,11 @@ app.screen().addWidget(cornerBadge);
 app.screen().addWidget(demoFab);
 ```
 
-*Header: [`Core/AnchorLayout.h`](../src/TinyMaterialDesign/Core/AnchorLayout.h)*
+*Header: [`Core/AnchorLayout.h`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/src/TinyMaterialDesign/Core/AnchorLayout.h)*
 
 ![AnchorLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/anchor-layout.png)
 
-*Full sketch: [`examples/layouts/anchor-layout/anchor-layout.ino`](../examples/layouts/anchor-layout/anchor-layout.ino)*
+*Full sketch: [`examples/layouts/anchor-layout/anchor-layout.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/layouts/anchor-layout/anchor-layout.ino)*
 
 ### `StackLayout`
 
@@ -1365,11 +1365,11 @@ for (size_t i = 0; i < 3; ++i) {
 }
 ```
 
-*Header: [`Core/StackLayout.h`](../src/TinyMaterialDesign/Core/StackLayout.h)*
+*Header: [`Core/StackLayout.h`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/src/TinyMaterialDesign/Core/StackLayout.h)*
 
 ![StackLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/stack-layout.png)
 
-*Full sketch: [`examples/layouts/stack-layout/stack-layout.ino`](../examples/layouts/stack-layout/stack-layout.ino)*
+*Full sketch: [`examples/layouts/stack-layout/stack-layout.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/layouts/stack-layout/stack-layout.ino)*
 
 ### `RadialLayout`
 
@@ -1398,11 +1398,11 @@ for (size_t i = 0; i < 6; ++i) {
 }
 ```
 
-*Header: [`Core/RadialLayout.h`](../src/TinyMaterialDesign/Core/RadialLayout.h)*
+*Header: [`Core/RadialLayout.h`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/src/TinyMaterialDesign/Core/RadialLayout.h)*
 
 ![RadialLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/radial-layout.png)
 
-*Full sketch: [`examples/layouts/radial-layout/radial-layout.ino`](../examples/layouts/radial-layout/radial-layout.ino)*
+*Full sketch: [`examples/layouts/radial-layout/radial-layout.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/layouts/radial-layout/radial-layout.ino)*
 
 ### `TableLayout`
 
@@ -1442,11 +1442,11 @@ app.screen().addWidget(wide2);
 app.screen().addWidget(narrow2);
 ```
 
-*Header: [`Core/TableLayout.h`](../src/TinyMaterialDesign/Core/TableLayout.h)*
+*Header: [`Core/TableLayout.h`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/src/TinyMaterialDesign/Core/TableLayout.h)*
 
 ![TableLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/table-layout.png)
 
-*Full sketch: [`examples/layouts/table-layout/table-layout.ino`](../examples/layouts/table-layout/table-layout.ino)*
+*Full sketch: [`examples/layouts/table-layout/table-layout.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/layouts/table-layout/table-layout.ino)*
 
 ---
 
@@ -1459,7 +1459,7 @@ cmake --build build --target button   # or any other control's directory name
 ./build/examples/controls/button/button
 ```
 
-See [`examples/kitchen-sink`](../examples/kitchen-sink) for all of the
+See [`examples/kitchen-sink`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/kitchen-sink) for all of the
 original widgets combined into one scrollable screen, and
-[`examples/controls/README.md`](../examples/controls/README.md) for the full
+[`examples/controls/README.md`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/README.md) for the full
 one-sketch-per-widget list.
