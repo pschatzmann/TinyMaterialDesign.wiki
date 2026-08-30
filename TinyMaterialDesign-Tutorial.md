@@ -211,7 +211,7 @@ demoButton.onClick = []() { printf("Button tapped\n"); };
 app.screen().addWidget(demoButton);
 ```
 
-![Button](images/button.png)
+![Button](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/button.png)
 
 *Full sketch: [`examples/controls/button/button.ino`](../examples/controls/button/button.ino)*
 
@@ -236,7 +236,7 @@ demoIconButton.onClick = []() { printf("Icon button tapped\n"); };
 app.screen().addWidget(demoIconButton);
 ```
 
-![IconButton](images/icon-button.png)
+![IconButton](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/icon-button.png)
 
 *Full sketch: [`examples/controls/icon-button/icon-button.ino`](../examples/controls/icon-button/icon-button.ino)*
 
@@ -259,7 +259,7 @@ demoFab.onClick = []() { printf("FAB tapped\n"); };
 app.screen().addWidget(demoFab);
 ```
 
-![FloatingActionButton (FAB)](images/fab.png)
+![FloatingActionButton (FAB)](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/fab.png)
 
 *Full sketch: [`examples/controls/fab/fab.ino`](../examples/controls/fab/fab.ino)*
 
@@ -282,7 +282,7 @@ demoChip.onChange = [](bool selected) { printf("Chip: %s\n", selected ? "selecte
 app.screen().addWidget(demoChip);
 ```
 
-![Chip](images/chip.png)
+![Chip](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/chip.png)
 
 *Full sketch: [`examples/controls/chip/chip.ino`](../examples/controls/chip/chip.ino)*
 
@@ -308,7 +308,7 @@ demoCheckbox.onChange = [](bool checked) { printf("Checkbox: %s\n", checked ? "c
 app.screen().addWidget(demoCheckbox);
 ```
 
-![Checkbox](images/checkbox.png)
+![Checkbox](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/checkbox.png)
 
 *Full sketch: [`examples/controls/checkbox/checkbox.ino`](../examples/controls/checkbox/checkbox.ino)*
 
@@ -330,7 +330,7 @@ demoSwitch.onChange = [](bool value) { printf("Switch: %s\n", value ? "on" : "of
 app.screen().addWidget(demoSwitch);
 ```
 
-![Switch](images/switch.png)
+![Switch](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/switch.png)
 
 *Full sketch: [`examples/controls/switch/switch.ino`](../examples/controls/switch/switch.ino)*
 
@@ -354,7 +354,7 @@ demoRadio.onSelected = []() { printf("Radio selected\n"); };
 app.screen().addWidget(demoRadio);
 ```
 
-![RadioButton](images/radio-button.png)
+![RadioButton](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/radio-button.png)
 
 *Full sketch: [`examples/controls/radio-button/radio-button.ino`](../examples/controls/radio-button/radio-button.ino)*
 
@@ -376,7 +376,7 @@ demoSlider.onChange = [](float value) { printf("Slider: %d\n", static_cast<int>(
 app.screen().addWidget(demoSlider);
 ```
 
-![Slider](images/slider.png)
+![Slider](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/slider.png)
 
 *Full sketch: [`examples/controls/slider/slider.ino`](../examples/controls/slider/slider.ino)*
 
@@ -401,7 +401,7 @@ demoSegmented.onChange = [](uint32_t mask) { printf("Segmented selection mask: %
 app.screen().addWidget(demoSegmented);
 ```
 
-![SegmentedButton](images/segmented-button.png)
+![SegmentedButton](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/segmented-button.png)
 
 *Full sketch: [`examples/controls/segmented-button/segmented-button.ino`](../examples/controls/segmented-button/segmented-button.ino)*
 
@@ -424,7 +424,7 @@ Badge<RGB565> demoBadge(Bounds((app.width() - 24) / 2, (app.height() - 24) / 2, 
 app.screen().addWidget(demoBadge);
 ```
 
-![Badge](images/badge.png)
+![Badge](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/badge.png)
 
 *Full sketch: [`examples/controls/badge/badge.ino`](../examples/controls/badge/badge.ino)*
 
@@ -450,7 +450,7 @@ LinearProgressIndicator<RGB565> demoProgress(Bounds(20, (app.height() - 8) / 2, 
 app.screen().addWidget(demoProgress);
 ```
 
-![LinearProgressIndicator](images/linear-progress-indicator.png)
+![LinearProgressIndicator](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/linear-progress-indicator.png)
 
 *Full sketch: [`examples/controls/linear-progress-indicator/linear-progress-indicator.ino`](../examples/controls/linear-progress-indicator/linear-progress-indicator.ino)*
 
@@ -472,7 +472,7 @@ CircularProgressIndicator<RGB565> demoProgress(Bounds((app.width() - 48) / 2, (a
 app.screen().addWidget(demoProgress);
 ```
 
-![CircularProgressIndicator](images/circular-progress-indicator.png)
+![CircularProgressIndicator](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/circular-progress-indicator.png)
 
 *Full sketch: [`examples/controls/circular-progress-indicator/circular-progress-indicator.ino`](../examples/controls/circular-progress-indicator/circular-progress-indicator.ino)*
 
@@ -495,7 +495,7 @@ app.screen().addFixedWidget(demoSnackbar);
 demoSnackbar.show("Saved", "Undo");
 ```
 
-![Snackbar](images/snackbar.png)
+![Snackbar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/snackbar.png)
 
 *Full sketch: [`examples/controls/snackbar/snackbar.ino`](../examples/controls/snackbar/snackbar.ino)*
 
@@ -520,7 +520,7 @@ demoTooltip.showFor(Bounds(app.width() / 2 - 10, app.height() / 2 - 10, 20, 20),
                     /*durationMs=*/60000);
 ```
 
-![Tooltip](images/tooltip.png)
+![Tooltip](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/tooltip.png)
 
 *Full sketch: [`examples/controls/tooltip/tooltip.ino`](../examples/controls/tooltip/tooltip.ino)*
 
@@ -544,7 +544,7 @@ Banner<RGB565> demoBanner(Bounds(0, app.height() - 80, app.width(), 80), "You're
 app.screen().addFixedWidget(demoBanner);
 ```
 
-![Banner](images/banner.png)
+![Banner](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/banner.png)
 
 *Full sketch: [`examples/controls/banner/banner.ino`](../examples/controls/banner/banner.ino)*
 
@@ -570,7 +570,7 @@ Card<RGB565> demoCard(Bounds(20, (app.height() - 140) / 2, app.width() - 40, 140
 app.screen().addWidget(demoCard);
 ```
 
-![Card](images/card.png)
+![Card](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/card.png)
 
 *Full sketch: [`examples/controls/card/card.ino`](../examples/controls/card/card.ino)*
 
@@ -592,7 +592,7 @@ demoMediaCard.onClick = []() { printf("Media card tapped\n"); };
 app.screen().addWidget(demoMediaCard);
 ```
 
-![MediaCard](images/media-card.png)
+![MediaCard](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/media-card.png)
 
 *Full sketch: [`examples/controls/media-card/media-card.ino`](../examples/controls/media-card/media-card.ino)*
 
@@ -625,7 +625,7 @@ demoCarousel.onPageChange = [](int page) { printf("Carousel page: %d\n", page); 
 app.screen().addWidget(demoCarousel);
 ```
 
-![Carousel](images/carousel.png)
+![Carousel](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/carousel.png)
 
 *Full sketch: [`examples/controls/carousel/carousel.ino`](../examples/controls/carousel/carousel.ino)*
 
@@ -657,7 +657,7 @@ demoContainer.addChild(nestedPanel);
 app.screen().addWidget(demoContainer);
 ```
 
-![Container](images/container.png)
+![Container](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/container.png)
 
 *Full sketch: [`examples/controls/container/container.ino`](../examples/controls/container/container.ino)*
 
@@ -705,7 +705,7 @@ app.screen().addFixedWidget(appBar);
 app.screen().addWidget(bigList);
 ```
 
-![Virtualized list](images/virtualized-list.png)
+![Virtualized list](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/virtualized-list.png)
 
 *Full sketch: [`examples/controls/virtualized-list/virtualized-list.ino`](../examples/controls/virtualized-list/virtualized-list.ino)*
 
@@ -734,7 +734,7 @@ demoListItem.onClick = []() { printf("List item tapped\n"); };
 app.screen().addWidget(demoListItem);
 ```
 
-![ListItem](images/list-item.png)
+![ListItem](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/list-item.png)
 
 *Full sketch: [`examples/controls/list-item/list-item.ino`](../examples/controls/list-item/list-item.ino)*
 
@@ -754,7 +754,7 @@ Divider<RGB565> demoDivider(Bounds(20, (app.height() - 2) / 2, app.width() - 40,
 app.screen().addWidget(demoDivider);
 ```
 
-![Divider](images/divider.png)
+![Divider](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/divider.png)
 
 *Full sketch: [`examples/controls/divider/divider.ino`](../examples/controls/divider/divider.ino)*
 
@@ -776,7 +776,7 @@ Label<RGB565> demoLabel(Bounds(20, (app.height() - 24) / 2, app.width() - 40, 24
 app.screen().addWidget(demoLabel);
 ```
 
-![Label](images/label.png)
+![Label](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/label.png)
 
 *Full sketch: [`examples/controls/label/label.ino`](../examples/controls/label/label.ino)*
 
@@ -818,7 +818,7 @@ demoAppBar.setColorOverride(theme.colors.primary, theme.colors.onPrimary);
 app.screen().addFixedWidget(demoAppBar);
 ```
 
-![AppBar](images/app-bar.png)
+![AppBar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/app-bar.png)
 
 *Full sketch: [`examples/controls/app-bar/app-bar.ino`](../examples/controls/app-bar/app-bar.ino)*
 
@@ -843,7 +843,7 @@ demoTabs.onChange = [](int index) { printf("Tab selected: %d\n", index); };
 app.screen().addWidget(demoTabs);
 ```
 
-![TabBar](images/tab-bar.png)
+![TabBar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/tab-bar.png)
 
 *Full sketch: [`examples/controls/tab-bar/tab-bar.ino`](../examples/controls/tab-bar/tab-bar.ino)*
 
@@ -868,7 +868,7 @@ demoNavBar.onChange = [](int index) { printf("Nav destination: %d\n", index); };
 app.screen().addFixedWidget(demoNavBar);
 ```
 
-![NavigationBar](images/navigation-bar.png)
+![NavigationBar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/navigation-bar.png)
 
 *Full sketch: [`examples/controls/navigation-bar/navigation-bar.ino`](../examples/controls/navigation-bar/navigation-bar.ino)*
 
@@ -892,7 +892,7 @@ demoNavRail.onChange = [](int index) { printf("Nav destination: %d\n", index); }
 app.screen().addFixedWidget(demoNavRail);
 ```
 
-![NavigationRail](images/navigation-rail.png)
+![NavigationRail](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/navigation-rail.png)
 
 *Full sketch: [`examples/controls/navigation-rail/navigation-rail.ino`](../examples/controls/navigation-rail/navigation-rail.ino)*
 
@@ -925,7 +925,7 @@ demoDrawer.onScrimTap = []() { app.screen().dismissDialog(); };
 app.screen().presentDialog(demoDrawer);
 ```
 
-![Drawer](images/drawer.png)
+![Drawer](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/drawer.png)
 
 *Full sketch: [`examples/controls/drawer/drawer.ino`](../examples/controls/drawer/drawer.ino)*
 
@@ -957,7 +957,7 @@ demoMenu.onOutsideTap = []() { app.screen().dismissDialog(); };
 app.screen().presentDialog(demoMenu);
 ```
 
-![Menu](images/menu.png)
+![Menu](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/menu.png)
 
 *Full sketch: [`examples/controls/menu/menu.ino`](../examples/controls/menu/menu.ino)*
 
@@ -989,7 +989,7 @@ demoDialog.addAction(dialogOk);
 app.screen().presentDialog(demoDialog);
 ```
 
-![Dialog](images/dialog.png)
+![Dialog](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/dialog.png)
 
 *Full sketch: [`examples/controls/dialog/dialog.ino`](../examples/controls/dialog/dialog.ino)*
 
@@ -1021,7 +1021,7 @@ demoSheet.onScrimTap = []() { app.screen().dismissDialog(); };
 app.screen().presentDialog(demoSheet);
 ```
 
-![BottomSheet](images/bottom-sheet.png)
+![BottomSheet](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/bottom-sheet.png)
 
 *Full sketch: [`examples/controls/bottom-sheet/bottom-sheet.ino`](../examples/controls/bottom-sheet/bottom-sheet.ino)*
 
@@ -1049,7 +1049,7 @@ demoField.onSubmit = []() { printf("Submitted: %s\n", demoField.text().c_str());
 app.screen().addWidget(demoField);
 ```
 
-![TextField](images/text-field.png)
+![TextField](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/text-field.png)
 
 *Full sketch: [`examples/controls/text-field/text-field.ino`](../examples/controls/text-field/text-field.ino)*
 
@@ -1073,7 +1073,7 @@ TextArea<RGB565> demoArea(Bounds(20, (app.height() - 140) / 2, app.width() - 40,
 app.screen().addWidget(demoArea);
 ```
 
-![TextArea](images/text-area.png)
+![TextArea](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/text-area.png)
 
 *Full sketch: [`examples/controls/text-area/text-area.ino`](../examples/controls/text-area/text-area.ino)*
 
@@ -1097,7 +1097,7 @@ demoSearch.onSubmit = []() { printf("Search submitted: %s\n", demoSearch.text().
 app.screen().addWidget(demoSearch);
 ```
 
-![SearchBar](images/search-bar.png)
+![SearchBar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/search-bar.png)
 
 *Full sketch: [`examples/controls/search-bar/search-bar.ino`](../examples/controls/search-bar/search-bar.ino)*
 
@@ -1124,7 +1124,7 @@ demoKeyboard.visible = true;
 app.screen().addFixedWidget(demoKeyboard);
 ```
 
-![Keyboard](images/keyboard.png)
+![Keyboard](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/keyboard.png)
 
 *Full sketch: [`examples/controls/keyboard/keyboard.ino`](../examples/controls/keyboard/keyboard.ino)*
 
@@ -1183,7 +1183,7 @@ for (size_t i = 0; i < 4; ++i) {
 
 *Header: [`Core/GridLayout.h`](../src/TinyMaterialDesign/Core/GridLayout.h)*
 
-![GridLayout](images/grid-layout.png)
+![GridLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/grid-layout.png)
 
 *Full sketch: [`examples/layouts/grid-layout/grid-layout.ino`](../examples/layouts/grid-layout/grid-layout.ino)*
 
@@ -1215,7 +1215,7 @@ app.screen().addWidget(buttonC);
 
 *Header: [`Core/LinearLayout.h`](../src/TinyMaterialDesign/Core/LinearLayout.h)*
 
-![LinearLayout](images/linear-layout.png)
+![LinearLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/linear-layout.png)
 
 *Full sketch: [`examples/layouts/linear-layout/linear-layout.ino`](../examples/layouts/linear-layout/linear-layout.ino)*
 
@@ -1249,7 +1249,7 @@ for (size_t i = 0; i < 6; ++i) {
 
 *Header: [`Core/FlowLayout.h`](../src/TinyMaterialDesign/Core/FlowLayout.h)*
 
-![FlowLayout](images/flow-layout.png)
+![FlowLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/flow-layout.png)
 
 *Full sketch: [`examples/layouts/flow-layout/flow-layout.ino`](../examples/layouts/flow-layout/flow-layout.ino)*
 
@@ -1278,7 +1278,7 @@ app.screen().addWidget(contentCard);
 
 *Header: [`Core/SplitLayout.h`](../src/TinyMaterialDesign/Core/SplitLayout.h)*
 
-![SplitLayout](images/split-layout.png)
+![SplitLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/split-layout.png)
 
 *Full sketch: [`examples/layouts/split-layout/split-layout.ino`](../examples/layouts/split-layout/split-layout.ino)*
 
@@ -1312,7 +1312,7 @@ app.screen().addWidget(demoFab);
 
 *Header: [`Core/AnchorLayout.h`](../src/TinyMaterialDesign/Core/AnchorLayout.h)*
 
-![AnchorLayout](images/anchor-layout.png)
+![AnchorLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/anchor-layout.png)
 
 *Full sketch: [`examples/layouts/anchor-layout/anchor-layout.ino`](../examples/layouts/anchor-layout/anchor-layout.ino)*
 
@@ -1367,7 +1367,7 @@ for (size_t i = 0; i < 3; ++i) {
 
 *Header: [`Core/StackLayout.h`](../src/TinyMaterialDesign/Core/StackLayout.h)*
 
-![StackLayout](images/stack-layout.png)
+![StackLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/stack-layout.png)
 
 *Full sketch: [`examples/layouts/stack-layout/stack-layout.ino`](../examples/layouts/stack-layout/stack-layout.ino)*
 
@@ -1400,7 +1400,7 @@ for (size_t i = 0; i < 6; ++i) {
 
 *Header: [`Core/RadialLayout.h`](../src/TinyMaterialDesign/Core/RadialLayout.h)*
 
-![RadialLayout](images/radial-layout.png)
+![RadialLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/radial-layout.png)
 
 *Full sketch: [`examples/layouts/radial-layout/radial-layout.ino`](../examples/layouts/radial-layout/radial-layout.ino)*
 
@@ -1444,7 +1444,7 @@ app.screen().addWidget(narrow2);
 
 *Header: [`Core/TableLayout.h`](../src/TinyMaterialDesign/Core/TableLayout.h)*
 
-![TableLayout](images/table-layout.png)
+![TableLayout](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/table-layout.png)
 
 *Full sketch: [`examples/layouts/table-layout/table-layout.ino`](../examples/layouts/table-layout/table-layout.ino)*
 
