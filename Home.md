@@ -1,1 +1,2 @@
 - [Tutorial](https://github.com/pschatzmann/TinyMaterialDesign/wiki/TinyMaterialDesign-Tutorial)
+- [Tests](https://github.com/pschatzmann/TinyMaterialDesign/wiki/Testing)
