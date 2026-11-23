@@ -72,6 +72,17 @@ Everything here is a template over `RGB_T` (`RGB565`/`RGB666`/`RGB888`),
 matching TinyGPU's own convention - pick whichever pixel format matches your
 panel and every widget, theme, and helper follows.
 
+### Where it runs
+
+- **Arduino** - install TinyMaterialDesign and TinyGPU into the Arduino
+  libraries folder and compile for an ESP32, RP2040, or other board that
+  TinyGPU supports.
+- **ESP-IDF** - use it as a component next to TinyGPU and `arduino-esp32`.
+- **Desktop** - the same sketches build with CMake and run in an SDL window
+  through `LCDBoardDesktopSDL`, so you can develop and test a UI on your
+  computer before flashing hardware. See
+  [Building and running the examples](#building-and-running-the-examples).
+
 ### Core concepts
 
 - **`Widget<RGB_T>`** is the base class every control derives from. It owns

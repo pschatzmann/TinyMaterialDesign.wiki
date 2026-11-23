@@ -2,3 +2,4 @@
 - [Themes and Fonts](https://github.com/pschatzmann/TinyMaterialDesign/wiki/Themes-and-Fonts)
 - [Tests](https://github.com/pschatzmann/TinyMaterialDesign/wiki/Testing)
 - [Class Documentaion](https://pschatzmann.github.io/TinyMaterialDesign/annotated.html)
+- [Building on the desktop](https://github.com/pschatzmann/TinyMaterialDesign/wiki/TinyMaterialDesign-Tutorial#building-and-running-the-examples) (CMake + SDL)
