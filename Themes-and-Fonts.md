@@ -1,5 +1,3 @@
-# Themes and Fonts
-
 Every widget takes its colors, corner radii, spacing and text fonts from a
 single `MaterialTheme<RGB_T>`. Change the theme and the whole UI follows.
 This chapter covers what a theme contains, how to pick or customize one,
