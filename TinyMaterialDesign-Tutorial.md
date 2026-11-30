@@ -34,6 +34,7 @@
   - [`Label`](#label)
 - [Navigation](#navigation)
   - [`AppBar`](#appbar)
+  - [`StatusBar`](#statusbar)
   - [`TabBar`](#tabbar)
   - [`NavigationBar`](#navigationbar)
   - [`NavigationRail`](#navigationrail)
@@ -832,6 +833,73 @@ app.screen().addFixedWidget(demoAppBar);
 ![AppBar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/app-bar.png)
 
 *Full sketch: [`examples/controls/app-bar/app-bar.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/app-bar/app-bar.ino)*
+
+### `StatusBar`
+
+An Android-style system status bar for the very top of the screen: date and time on the left; Bluetooth, WiFi signal strength and battery on the right (battery at the far edge). Your own icons and information can be added on either side. Register it with `Screen::addFixedWidget()` so it does not scroll; an `AppBar` usually goes directly below it.
+
+**Guidelines**
+
+- `StatusBar<RGB565> bar(app.width())` creates a full-width bar of `StatusBar::kDefaultHeight` (24 px) at y = 0; pass `Bounds` for any other size or position.
+- The status bar does not read the hardware itself - feed it your device's state through the stock items `wifi()`, `battery()`, `bluetooth()` and `clock()`. The setters only trigger a redraw when a value actually changes, so it is fine to call them every `loop()`.
+- `wifi().setRssi(WiFi.RSSI())` converts dBm to 0-4 bars (`setStrength()` sets bars directly); `setConnected(false)` shows a dimmed fan with a cross.
+- `battery().setLevel(0..100)`, `setCharging()` (adds a bolt) and `setShowPercent()` (adds "72%"). At or below `setLowThreshold()` (default 15%) and not charging, the fill turns red.
+- `bluetooth().setConnected(true)` adds the "device connected" dots; hide the icon with `setVisible(false)` while Bluetooth is off. Any item can be hidden this way.
+- Add your own information with `StatusIconItem` - any `IconPainter` glyph from `Draw/Icons.h` (or your own) and/or a text. `addLeft()` places it after the clock; `addRight()` places it left of the system icons, so they stay at the edge. `remove()` takes it out again. Items are not owned by the bar, so declare them globally, like widgets.
+- For anything else derive from `StatusBarItem` and implement `measureWidth()` and `draw()`; call `markChanged()` whenever its look changes.
+- `setColorOverride(background, foreground)` gives e.g. a black bar with white icons; `onClick` is called when the bar is tapped (e.g. to open a quick-settings `BottomSheet`).
+- If the bar gets too narrow, the right-hand items take priority and left-hand items that no longer fit are left out.
+
+```cpp
+StatusBar<RGB565> statusBar(app.width());
+
+// Custom items: a glyph and/or a text
+StatusIconItem<RGB565> notifications(drawBell<RGB565>, "3");  // "3 notifications"
+StatusIconItem<RGB565> vpn(drawLock<RGB565>);
+StatusIconItem<RGB565> temperature("21C");
+
+// setup():
+statusBar.addLeft(notifications);
+statusBar.addRight(vpn);
+statusBar.addRight(temperature);
+
+statusBar.battery().setShowPercent(true);
+statusBar.bluetooth().setConnected(true);
+statusBar.onClick = []() { printf("Status bar tapped\n"); };
+
+app.screen().addFixedWidget(statusBar);
+
+// loop(): report the real device state
+statusBar.wifi().setConnected(WiFi.status() == WL_CONNECTED);
+statusBar.wifi().setRssi(WiFi.RSSI());
+statusBar.battery().setLevel(readBatteryPercent());  // your own function
+temperature.setText("22C");
+app.update();
+```
+
+**Date and time**
+
+The clock shows the system time (`time(nullptr)`), formatted with `strftime()`. The default format is `"%H:%M %a %d %b"` (e.g. `13:35 Sun 29 Nov`); change it with `clock().setFormat("%H:%M")`. It checks the time once a second and only redraws when the displayed text changes - with `"%H:%M"` that is once a minute.
+
+A microcontroller like the ESP32 has no battery-backed clock: after every reset its time starts at 1 January 1970. As long as the time is not valid (before 2001), **the date and time are not shown at all** and take no space in the bar. They appear as soon as the system time is set, e.g.:
+
+```cpp
+// From the internet (ESP32, after WiFi is connected), with your time zone:
+configTzTime("CET-1CEST,M3.5.0,M10.5.0/3", "pool.ntp.org");
+
+// Or set by hand (seconds since 1970, UTC):
+struct timeval tv = { .tv_sec = 1795955696 };
+settimeofday(&tv, nullptr);
+
+// Or from an RTC module / GPS instead of the system time:
+statusBar.clock().setTimeSource([]() { return rtc.now().unixtime(); });
+```
+
+Use `clock().setPlaceholder("--:--")` if you prefer a placeholder text while the time is unknown. On the desktop the operating system's time is used, so the clock works right away.
+
+![StatusBar](https://raw.githubusercontent.com/pschatzmann/TinyMaterialDesign/main/docs/images/status-bar.png)
+
+*Full sketch: [`examples/controls/status-bar/status-bar.ino`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/status-bar/status-bar.ino)*
 
 ### `TabBar`
 
