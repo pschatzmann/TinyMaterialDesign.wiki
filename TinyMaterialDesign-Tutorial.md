@@ -804,6 +804,8 @@ A top app bar: a title plus optional leading/trailing icon widgets (typically `I
 
 - Attach `leading`/`trailing` directly as pointer fields (see `leadingRect()`/`trailingRect()`) - do **not** also add them to `Screen` separately, or they'd be hit-tested twice.
 - Use `setColorOverride()` to recolor just the bar (e.g. to reflect the active theme's primary color) without affecting the rest of the screen.
+- Taps are generous: a tap anywhere in the bar's full height, from its left edge to 16 px past the leading icon, goes to the leading icon (the same for the trailing icon from the right edge). That makes the icons easy to hit on a small touch screen; change the 16 px with `setTouchMargin()`. A tap on the title does nothing.
+- By default the title and the icons are centered vertically. Directly below a `StatusBar` of the same color that leaves a large gap between the status line and the title; `setTopAligned(true, rowHeight, padding)` puts them in a row of `rowHeight` pixels at the top of the bar instead (any remaining height stays empty below). Call it **before** `leadingRect()`/`trailingRect()`, which follow that row - see the `StatusBar` section below.
 
 ```cpp
 // --- AppBar (the control under test) -----------------------------------------
@@ -849,6 +851,20 @@ An Android-style system status bar for the very top of the screen: date and time
 - For anything else derive from `StatusBarItem` and implement `measureWidth()` and `draw()`; call `markChanged()` whenever its look changes.
 - `setColorOverride(background, foreground)` gives e.g. a black bar with white icons; `onClick` is called when the bar is tapped (e.g. to open a quick-settings `BottomSheet`).
 - If the bar gets too narrow, the right-hand items take priority and left-hand items that no longer fit are left out.
+- To make the status bar and an `AppBar` below it read as one header, give both the same colors and top-align the app bar's title, so it sits right under the status line rather than in the middle of the bar:
+
+```cpp
+constexpr int32_t kStatusBarHeight = StatusBar<RGB565>::kDefaultHeight;  // 24
+StatusBar<RGB565> statusBar(Bounds(0, 0, app.width(), kStatusBarHeight));
+AppBar<RGB565> appBar(Bounds(0, kStatusBarHeight, app.width(), 28), "My App");
+
+// setup():
+statusBar.setColorOverride(theme.colors.primary, theme.colors.onPrimary);
+appBar.setColorOverride(theme.colors.primary, theme.colors.onPrimary);
+appBar.setTopAligned(true, /*rowHeight=*/24);  // before leadingRect()/trailingRect()
+menuButton = IconButton<RGB565>(appBar.leadingRect(), drawMenu<RGB565>);
+appBar.leading = &menuButton;
+```
 
 ```cpp
 StatusBar<RGB565> statusBar(app.width());
@@ -1539,6 +1555,8 @@ cmake --build build --target button   # or any other control's directory name
 ```
 
 See [`examples/kitchen-sink`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/kitchen-sink) for all of the
-original widgets combined into one scrollable screen, and
+original widgets combined into one scrollable screen - below a `StatusBar` and a top-aligned `AppBar` that form one header. Tap the
+status bar (or "WiFi" in the drawer) for a `WifiLoginPage` (on the desktop a simulated WiFi: the password of the secured
+networks is "demo"), and "Open file" in the drawer for a `FileDialog` over a small demo folder tree. See also
 [`examples/controls/README.md`](https://github.com/pschatzmann/TinyMaterialDesign/blob/main/examples/controls/README.md) for the full
 one-sketch-per-widget list.
