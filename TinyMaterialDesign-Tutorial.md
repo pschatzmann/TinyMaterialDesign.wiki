@@ -153,9 +153,10 @@ void loop() {
   through a static self-pointer rather than a capturing lambda. Every
   sketch this replaces only ever had one `Screen`/`GestureDetector` pair as
   globals anyway, so this isn't a new restriction in practice.
-- Not used by `kitchen-sink.ino`/`esp32-radio.ino`, which hand-assemble
-  their own board/surface/display/gestures/`Screen` instead, since they
-  need more than one board type or extra wiring `App` doesn't cover.
+- `kitchen-sink.ino` uses `App` too, with its own board choice for ESP32
+  and desktop. `esp32-radio.ino` hand-assembles its own
+  board/surface/display/gestures/`Screen` instead, since it needs extra
+  wiring `App` doesn't cover.
 
 ### The shared sketch skeleton
 
@@ -1204,6 +1205,7 @@ An on-screen QWERTY keyboard that drives one text input (`TextField` or `TextAre
 
 - Add it to `Screen` *after* every field it manages, so it draws (and hit-tests) on top of them while shown.
 - Enter and Done are deliberately separate: Enter always inserts a literal newline; Done always means "finished editing" and hides the keyboard.
+- On the desktop build, the computer keyboard types into the focused field too, with no extra code (`App` handles it). Printable characters are inserted, Backspace deletes, Return or Escape finishes editing, and Shift+Return inserts a newline. Non-ASCII text is ignored. Nothing is typed while no field's keyboard is shown.
 - This example forces it visible directly (no managed field) purely to keep it a single-control demo - keys still respond, they just have nowhere to insert characters.
 
 ```cpp
